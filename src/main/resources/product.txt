@@ -1,0 +1,506 @@
+Electronics & Tech
+Title: AeroBuds Pro Wireless Earbuds
+Category: Electronics & Tech
+Price: $129.99
+Description: Compact true wireless earbuds engineered for crystal-clear audio and all-day comfort during workouts or commutes.Features: Active Noise Cancellation, 32-hour total battery life, IPX5 water resistance, Bluetooth 5.3.
+
+Title: UltraView 27" 4K IPS Monitor
+Category: Electronics & Tech
+Price: $349.00
+Description: A color-accurate 4K UHD monitor designed for creative professionals, programmers, and multitaskers.Features: 99% sRGB coverage, USB-C 65W power delivery, ergonomic height-adjustable stand, HDR10 support.
+
+Title: KeyMaster Mechanical Keyboard
+Category: Electronics & Tech
+Price: $89.50
+Description: Tactile 75% mechanical keyboard featuring customizable RGB backlighting and hot-swappable switches.Features: Aluminum frame, detachable braided USB-C cable, N-key rollover, Mac and Windows compatibility.
+
+Title: PowerVault 20,000mAh Portable Charger
+Category: Electronics & Tech
+Price: $54.99
+Description: High-capacity power bank capable of fast-charging laptops, tablets, and smartphones simultaneously.Features: 65W PD output, dual USB-C ports, LED digital battery display, airline-safe capacity.
+
+Title: StreamCam 1080p HD Webcam
+Category: Electronics & Tech
+Price: $69.99
+Description: Sharp full-HD webcam with built-in ring light and dual microphones for remote work and content creation.Features: Auto-focus lens, 3-level adjustable ring light, privacy shutter cover, universal monitor clip.
+
+Title: SmartPulse Fitness Tracker Watch
+Category: Electronics & Tech
+Price: $79.95
+Description: Lightweight smartwatch that tracks daily activity, heart rate, and sleep stages with a bright AMOLED display.Features: Built-in GPS, 14-day battery life, 5ATM waterproof rating, 100+ workout modes.
+
+Title: SonicBoom Portable Bluetooth Speaker
+Category: Electronics & Tech
+Price: $59.00
+Description: Rugged outdoor speaker delivering 360-degree stereo sound with deep bass in a compact cylindrical body.Features: IP67 dust and waterproof, 15-hour playtime, stereo pairing mode, built-in carabiner loop.
+
+Title: HubPro 8-in-1 USB-C Docking Station
+Category: Electronics & Tech
+Price: $45.99
+Description: Expand your laptop’s connectivity with a sleek aluminum hub featuring video, data, and charging ports.Features: 4K HDMI output, Gigabit Ethernet, SD/microSD card readers, 100W pass-through charging.
+
+Title: GlidePro Ergonomic Wireless Mouse
+Category: Electronics & Tech
+Price: $39.99
+Description: Sculpted wireless mouse designed to reduce wrist strain during extended computer use.Features: Silent click buttons, adjustable DPI up to 4000, dual-mode Bluetooth/2.4GHz, rechargeable battery.
+
+Title: CineMini Pocket Smart Projector
+Category: Electronics & Tech
+Price: $219.00
+Description: Soda-can-sized smart projector that turns any wall or ceiling into a 100-inch home theater screen.Features: Auto keystone correction, built-in Android TV, dual 5W speakers, 3-hour battery playback.
+
+Title: AirTagFinder Smart Item Tracker (4-Pack)
+Category: Electronics & Tech
+Price: $49.99
+Description: Slim Bluetooth trackers that attach to keys, wallets, and luggage for instant location alerts.Features: Replaceable CR2032 battery, 85dB built-in buzzer, water-resistant casing, crowd-find network.
+
+Title: ChargePad 3-in-1 Magnetic Wireless Station
+Category: Electronics & Tech
+Price: $64.99
+Description: Foldable charging stand that powers your phone, smartwatch, and wireless earbuds simultaneously.Features: 15W fast wireless charging, strong magnetic alignment, night-stand clock mode, travel pouch included.
+
+Title: NetMesh Wi-Fi 6 Router System (2-Pack)
+Category: Electronics & Tech
+Price: $179.99
+Description: Whole-home mesh Wi-Fi system eliminating dead zones across up to 4,500 square feet.Features: Dual-band AX3000 speeds, supports 150+ devices, parental controls, easy app setup.
+
+Title: ClearView E-Ink Digital Notepad
+Category: Electronics & Tech
+Price: $299.00
+Description: Paper-like 10.3-inch E-Ink tablet built for distraction-free reading, sketching, and note-taking.Features: Pressure-sensitive stylus included, anti-glare screen, handwriting-to-text conversion, weeks-long battery.
+
+Title: SafeGuard 2K Indoor Security Camera
+Category: Electronics & Tech
+Price: $34.99
+Description: Pan-and-tilt smart home camera offering crisp 2K video, night vision, and motion tracking.Features: Two-way audio, local microSD storage, smart person detection, works with Alexa and Google Home.
+
+Title: VoltDrive 1TB External NVMe SSD
+Category: Electronics & Tech
+Price: $94.99
+Description: Pocket-sized solid-state drive offering ultra-fast file transfers for 4K video editing and backups.Features: 1050MB/s read speeds, shock-resistant aluminum shell, USB 3.2 Gen 2, USB-C and USB-A cables included.
+
+Title: LumiBar Monitor Light Bar
+Category: Electronics & Tech
+Price: $42.50
+Description: Space-saving LED lamp that clips onto the top of your monitor to illuminate your desk without screen glare.Features: Stepless dimming, adjustable color temperature (2700K–6500K), touch controls, USB powered.
+
+Title: SoundShield Studio Condenser Microphone
+Category: Electronics & Tech
+Price: $74.99
+Description: Plug-and-play USB microphone tailored for podcasters, streamers, and voiceover artists.Features: Cardioid pickup pattern, built-in pop filter, zero-latency headphone jack, weighted desk stand.
+
+Title: SmartPlug Mini Wi-Fi Outlet (4-Pack)
+Category: Electronics & Tech
+Price: $27.99
+Description: Compact smart plugs that let you schedule and voice-control lamps, fans, and coffee makers from anywhere.Features: Energy usage monitoring, no hub required, sunrise/sunset scheduling, flame-retardant housing.
+
+Title: DashCam Pro 4K Dual-Channel Recorder
+Category: Electronics & Tech
+Price: $119.99
+Description: Front and rear car camera system capturing license plates clearly day or night.Features: Sony STARVIS night sensor, built-in GPS speed logger, 24-hour parking mode, supercapacitor battery.
+
+Home & Kitchen
+Title: BrewMaster Precision Pour-Over Kettle
+Category: Home & Kitchen
+Price: $69.00
+Description: Electric gooseneck kettle offering 1-degree temperature control for specialty coffee and tea brewing.Features: 304 stainless steel interior, 60-minute keep-warm function, built-in brew stopwatch, 0.9L capacity.
+
+Title: CrispAir 6-Quart Digital Air Fryer
+Category: Home & Kitchen
+Price: $99.95
+Description: Family-sized air fryer that delivers crispy, golden meals using up to 85% less oil than traditional frying.Features: 8 one-touch cooking presets, dishwasher-safe nonstick basket, shake reminder, 400°F max heat.
+
+Title: CloudRest Memory Foam Pillow (2-Pack)
+Category: Home & Kitchen
+Price: $54.99
+Description: Adjustable shredded memory foam pillows wrapped in a cooling bamboo-derived rayon cover.Features: Customizable loft height, CertiPUR-US certified foam, machine-washable cover, hypoallergenic.
+
+Title: ChefEdge 8-Inch Damascus Chef’s Knife
+Category: Home & Kitchen
+Price: $79.99
+Description: Razor-sharp kitchen knife forged from 67-layer high-carbon stainless steel for effortless slicing.Features: 15-degree double-bevel edge, ergonomic Pakkawood handle, full-tang balance, gift box included.
+
+Title: PureMist Ultrasonic Cool Mist Humidifier
+Category: Home & Kitchen
+Price: $44.99
+Description: Whisper-quiet top-fill humidifier ideal for bedrooms, nurseries, and indoor plants.Features: 4.5-liter tank, 40-hour runtime, essential oil diffuser tray, auto shut-off protection.
+
+Title: BambooStore Airtight Pantry Containers (14-Piece)
+Category: Home & Kitchen
+Price: $38.99
+Description: Clear borosilicate glass jars with silicone-sealed bamboo lids to keep dry goods fresh and organized.Features: Stackable design, BPA-free materials, chalkboard labels and marker included, dishwasher-safe glass.
+
+Title: RoboSweep LiDAR Robot Vacuum & Mop
+Category: Home & Kitchen
+Price: $279.00
+Description: Smart robotic vacuum with precision laser mapping that vacuums and mops hard floors and carpets.Features: 4000Pa strong suction, multi-floor mapping, no-go zone app controls, auto-recharge and resume.
+
+Title: CastIron Pro 12-Inch Pre-Seasoned Skillet
+Category: Home & Kitchen
+Price: $34.95
+Description: Heavy-duty cast iron frying pan offering superior heat retention for searing, baking, and sautéing.Features: Oven-safe up to 500°F, dual pour spouts, silicone handle holder included, induction compatible.
+
+Title: AromaPress French Press Coffee Maker
+Category: Home & Kitchen
+Price: $32.99
+Description: Double-walled stainless steel French press that keeps coffee piping hot for over an hour without breaking.Features: 4-level filtration screen, 34oz (8-cup) capacity, cool-touch handle, dishwasher safe.
+
+Title: LuxeWeave Organic Cotton Waffle Throw Blanket
+Category: Home & Kitchen
+Price: $48.00
+Description: Breathable, lightweight waffle-weave blanket crafted from 100% long-staple organic cotton.Features: OEKO-TEX Standard 100 certified, pre-washed softness, 60" x 80" dimensions, machine washable.
+
+Title: TurboBlend 1200W Countertop Blender
+Category: Home & Kitchen
+Price: $89.99
+Description: High-torque blender capable of crushing ice, frozen fruit, and nuts into silky smoothies in seconds.Features: 64oz BPA-free pitcher, 6-blade stainless steel assembly, pulse and smoothie modes, self-cleaning cycle.
+
+Title: CleanAir HEPA H13 Air Purifier
+Category: Home & Kitchen
+Price: $109.99
+Description: True HEPA air purifier designed to capture 99.97% of dust, pollen, pet dander, and smoke particles.Features: Covers up to 900 sq. ft., real-time air quality sensor, 24dB sleep mode, filter replacement indicator.
+
+Title: EndGrain Walnut Cutting Board
+Category: Home & Kitchen
+Price: $59.95
+Description: Thick, reversible butcher-block cutting board gentle on knife blades and resistant to deep scarring.Features: Deep juice groove, built-in side grip handles, pre-conditioned with food-grade mineral oil.
+
+Title: ThermoRead Instant Digital Meat Thermometer
+Category: Home & Kitchen
+Price: $19.99
+Description: Waterproof folding food thermometer delivering accurate internal temperature readings in 2 seconds.Features: Backlit rotating display, magnetic back, calibration function, auto-off battery saver.
+
+Title: VelvetTouch Non-Slip Hangers (50-Pack)
+Category: Home & Kitchen
+Price: $26.99
+Description: Ultra-slim velvet-flocked clothes hangers that maximize closet space and prevent garments from slipping.Features: 360-degree swivel chrome hooks, contoured shoulders, holds up to 10 lbs each, tie bar included.
+
+Title: AeroVac Cordless Stick Vacuum
+Category: Home & Kitchen
+Price: $159.99
+Description: Lightweight stick vacuum that converts easily into a handheld cleaner for stairs, cars, and upholstery.Features: 45-minute detachable battery, LED floorhead headlights, HEPA filtration, wall-mount charging dock.
+
+Title: SousVide Precision Immersion Circulator
+Category: Home & Kitchen
+Price: $84.99
+Description: Clamps onto any stockpot to circulate water at an exact temperature for restaurant-quality steaks and eggs.Features: 1100W fast heating, quiet brushless motor, IPX7 waterproof body, digital touchscreen control.
+
+Title: SilkySleep 100% Mulberry Silk Pillowcase
+Category: Home & Kitchen
+Price: $36.00
+Description: 22-momme pure mulberry silk pillowcase designed to minimize hair frizz and sleep creases.Features: Hidden zipper closure, temperature-regulating weave, OEKO-TEX certified, gift-boxed.
+
+Title: SpiceTower Revolving 20-Jar Spice Rack
+Category: Home & Kitchen
+Price: $34.99
+Description: Countertop stainless steel carousel pre-filled with 20 essential culinary herbs and spices.Features: Refillable glass jars, labeled sifter caps, smooth 360-degree rotating base, compact footprint.
+
+Title: EcoTrash Dual-Compartment Step Can
+Category: Home & Kitchen
+Price: $119.00
+Description: Fingerprint-resistant brushed stainless steel trash and recycling bin with soft-close lids.Features: Dual 30-liter removable inner buckets, heavy-duty steel foot pedal, odor filter compartment.
+
+Fashion & Accessories
+Title: Nomad Waxed Canvas Weekender Duffel
+Category: Fashion & Accessories
+Price: $115.00
+Description: Rugged water-resistant travel bag accented with full-grain leather straps and brass hardware.Features: Separate bottom shoe compartment, padded 16" laptop sleeve, trolley sleeve, 45L carry-on size.
+
+Title: Meridian Polarized Aviator Sunglasses
+Category: Fashion & Accessories
+Price: $65.00
+Description: Classic lightweight titanium-frame sunglasses with glare-blocking polarized lenses.Features: 100% UV400 protection, scratch-resistant oleophobic coating, adjustable silicone nose pads, hard case.
+
+Title: MerinoFlex Crewneck Everyday Sweater
+Category: Fashion & Accessories
+Price: $78.00
+Description: Breathable, temperature-regulating sweater knitted from ultra-fine Australian merino wool.Features: Naturally odor-resistant, pill-resistant knit, ribbed cuffs and hem, machine-washable cold.
+
+Title: SlimFold RFID-Blocking Leather Wallet
+Category: Fashion & Accessories
+Price: $35.00
+Description: Minimalist front-pocket bifold crafted from vegetable-tanned top-grain leather.Features: Holds up to 10 cards plus cash, integrated RFID shield, quick-access pull tab, ages with patina.
+
+Title: StormShield Packable Rain Jacket
+Category: Fashion & Accessories
+Price: $89.00
+Description: Seam-sealed waterproof shell that folds neatly into its own chest pocket for sudden downpours.Features: 10,000mm waterproof rating, breathable underarm vents, adjustable hood, PFC-free DWR finish.
+
+Title: CloudStride Knit Slip-On Sneakers
+Category: Fashion & Accessories
+Price: $74.95
+Description: Breathable stretch-knit walking shoes featuring responsive EVA foam midsoles for all-day wear.Features: Machine-washable upper, cushioned memory foam insole, slip-resistant rubber outsole, lightweight design.
+
+Title: ChronoMinimalist Stainless Steel Watch
+Category: Fashion & Accessories
+Price: $135.00
+Description: Clean bauhaus-inspired dress watch powered by a reliable Japanese quartz movement.Features: Sapphire-coated mineral crystal, quick-release Italian leather strap, 5ATM water resistance, date window.
+
+Title: UrbanCommute Anti-Theft Laptop Backpack
+Category: Fashion & Accessories
+Price: $69.99
+Description: Sleek water-repellent commuter backpack with hidden zippers and structured organization.Features: Fits up to 17" laptops, external USB charging port, luggage strap, breathable mesh back panel.
+
+Title: CashmereBlend Ribbed Beanie
+Category: Fashion & Accessories
+Price: $32.00
+Description: Soft, non-itchy winter beanie blending recycled cashmere and merino wool for warmth without bulk.Features: Double-layer cuff, unisex fit, breathable warmth, available in 8 earth tones.
+
+Title: FlexWeave Stretch Braided Belt
+Category: Fashion & Accessories
+Price: $28.50
+Description: Elastic woven belt with leather trim that adjusts to any waist position without preset holes.Features: Zinc-alloy buckle, 1.35-inch width, durable stretch-polypropylene weave, casual and golf ready.
+
+Title: BambooSoft No-Show Athletic Socks (6-Pair)
+Category: Fashion & Accessories
+Price: $21.99
+Description: Moisture-wicking low-cut socks engineered to stay hidden inside sneakers without slipping down.Features: Silicone heel grip, seamless toe closure, arch compression band, odor-fighting bamboo fibers.
+
+Title: Structured Linen Button-Down Shirt
+Category: Fashion & Accessories
+Price: $58.00
+Description: Tailored warm-weather shirt made from 100% European flax linen for effortless breathability.Features: Mother-of-pearl buttons, garment-washed softness, relaxed tailored fit, chest pocket.
+
+Title: LuxeTote Pebbled Vegan Leather Shopper
+Category: Fashion & Accessories
+Price: $64.00
+Description: Structured everyday tote spacious enough for a laptop, water bottle, and daily essentials.Features: Detachable zippered inner pouch, magnetic snap top, reinforced shoulder straps, scratch-resistant finish.
+
+Title: AlpineGrip Waterproof Chelsea Boots
+Category: Fashion & Accessories
+Price: $125.00
+Description: All-weather ankle boots combining classic silhouette styling with rugged lugged traction soles.Features: Waterproof full-grain leather, elastic side goring, cushioned Ortholite footbed, pull tabs.
+
+Title: BlueBlock Computer Reading Glasses
+Category: Fashion & Accessories
+Price: $29.99
+Description: Lightweight acetate frames fitted with anti-reflective lenses that filter high-energy blue light.Features: Spring hinges, zero-magnification or reader strengths, reduces eye fatigue, microfiber pouch.
+
+Health, Fitness & Personal Care
+Title: AlignPro Cork & Natural Rubber Yoga Mat
+Category: Health, Fitness & Personal Care
+Price: $68.00
+Description: Eco-friendly yoga mat offering superior wet-grip traction that improves the more you sweat.Features: 5mm joint-cushioning thickness, antimicrobial cork surface, alignment guide lines, carry strap included.
+
+Title: DeepPulse Percussion Massage Gun
+Category: Health, Fitness & Personal Care
+Price: $89.99
+Description: Quiet brushless deep-tissue massager designed to relieve muscle soreness and speed up recovery.Features: 6 interchangeable attachment heads, 20 speed levels, 12mm amplitude, 6-hour battery life.
+
+Title: DialWeight Adjustable Dumbbell Pair (5–52.5 lbs)
+Category: Health, Fitness & Personal Care
+Price: $329.00
+Description: Space-saving home gym dumbbells that replace 15 sets of weights with a quick turn of a dial.Features: 2.5-lb increments, secure safety locking tray, contoured non-slip grips, compact storage footprint.
+
+Title: SonicClean Rechargeable Electric Toothbrush
+Category: Health, Fitness & Personal Care
+Price: $49.99
+Description: High-frequency sonic toothbrush removing up to 10x more plaque than a manual brush.Features: 4 brushing modes, 2-minute smart quadrant timer, 45-day battery life, 4 replacement heads included.
+
+Title: HydroFlask Insulated Stainless Steel Bottle (32oz)
+Category: Health, Fitness & Personal Care
+Price: $34.95
+Description: Double-wall vacuum-insulated water bottle that keeps drinks ice-cold for 24 hours or hot for 12.Features: Leakproof straw lid, powder-coated sweat-free exterior, BPA-free 18/8 steel, wide mouth for ice.
+
+Title: PowerLoop Fabric Resistance Bands (Set of 3)
+Category: Health, Fitness & Personal Care
+Price: $22.99
+Description: Non-slip woven cotton-latex glute and leg bands that won’t roll, pinch, or snap during workouts.Features: Light, medium, and heavy resistance levels, inner grip strips, mesh travel bag, workout guide.
+
+Title: AeroDry Ionic High-Speed Hair Dryer
+Category: Health, Fitness & Personal Care
+Price: $119.99
+Description: Lightweight salon-grade hair dryer utilizing a 110,000 RPM motor to dry hair fast without heat damage.Features: Negative ion frizz control, smart thermo-regulation, magnetic styling concentrator, low noise level.
+
+Title: BodyMetric Smart Wi-Fi Body Composition Scale
+Category: Health, Fitness & Personal Care
+Price: $44.99
+Description: Tempered glass smart scale tracking 13 body metrics including weight, BMI, body fat, and muscle mass.Features: Syncs with Apple Health and Google Fit, unlimited user profiles, high-precision sensors, baby/pet mode.
+
+Title: VitaGlow Vitamin C + Hyaluronic Acid Serum
+Category: Health, Fitness & Personal Care
+Price: $28.00
+Description: Brightening daily facial serum formulated with 15% L-ascorbic acid to even skin tone and boost hydration.Features: Fragrance-free, dermatologist tested, UV-protective amber dropper bottle, cruelty-free formula.
+
+Title: ThermaWrap Reusable Hot & Cold Gel Pack
+Category: Health, Fitness & Personal Care
+Price: $19.95
+Description: Flexible plush-backed gel compress with adjustable strap for targeted back, knee, or shoulder relief.Features: Microwave or freezer safe, stays pliable when frozen, leakproof double-sealed seams, hands-free strap.
+
+Title: TrimMaster Waterproof Body & Beard Groomer
+Category: Health, Fitness & Personal Care
+Price: $45.99
+Description: Cordless precision trimmer with ceramic blades engineered to prevent nicks and tugs.Features: 100% IPX7 showerproof, built-in LED spotlight, 90-minute runtime, 4 adjustable guard combs.
+
+Title: ZenRest Weighted Blanket (15 lbs)
+Category: Health, Fitness & Personal Care
+Price: $79.00
+Description: Breathable cotton weighted blanket filled with non-toxic glass micro-beads for deep pressure relaxation.Features: 7-layer quilted pocket design, even weight distribution, machine washable, 60" x 80" size.
+
+Title: SpeedRope Weighted Aluminum Jump Rope
+Category: Health, Fitness & Personal Care
+Price: $24.99
+Description: Ball-bearing speed jump rope designed for HIIT cardio, boxing footwork, and double-unders.Features: Tangle-free coated steel cable, easily adjustable length, knurled aluminum handles, spare cable included.
+
+Title: PureClay Detoxifying Bentonite Face Mask
+Category: Health, Fitness & Personal Care
+Price: $18.50
+Description: Mineral-rich kaolin and bentonite clay mask that draws out excess oil and unclogs pores gently.Features: Infused with aloe vera and green tea, paraben-free, suitable for sensitive skin, 4oz jar.
+
+Title: OrthoRelief Acupressure Mat & Pillow Set
+Category: Health, Fitness & Personal Care
+Price: $39.99
+Description: Cushioned linen mat covered in thousands of stimulating lotus spikes to ease back and neck tension.Features: Eco-friendly coconut fiber filling, removable washable cover, storage carry bag included.
+
+Outdoor, Sports & Travel
+Title: TrailBlazer 2-Person Ultralight Backpacking Tent
+Category: Outdoor, Sports & Travel
+Price: $149.00
+Description: Four-season-capable dome tent weighing under 4 lbs for effortless backpacking and weekend camping.Features: 3000mm waterproof rainfly, aluminum poles, dual vestibule doors, quick 5-minute setup.
+
+Title: PackLite Hardside Carry-On Spinner Suitcase
+Category: Outdoor, Sports & Travel
+Price: $129.99
+Description: Scratch-resistant polycarbonate carry-on engineered to fit overhead bins on major international airlines.Features: 360-degree silent spinner wheels, TSA-approved combination lock, telescopic handle, compression divider.
+
+Title: TrekPro Carbon Fiber Trekking Poles (Pair)
+Category: Outdoor, Sports & Travel
+Price: $59.99
+Description: Ultralight collapsible hiking poles featuring sweat-absorbing cork grips and quick-flip locks.Features: Weighs 7.6 oz per pole, tungsten carbide tips, snow/mud baskets included, folds to 14 inches.
+
+Title: ChillBox 24-Can Soft Insulated Cooler Bag
+Category: Outdoor, Sports & Travel
+Price: $64.95
+Description: Leakproof welded-seam cooler bag keeping ice frozen for up to 36 hours on beach or boat trips.Features: Waterproof TPU outer shell, padded shoulder strap, built-in bottle opener, front dry pocket.
+
+Title: LumenBeam 1000-Lumen Rechargeable Headlamp
+Category: Outdoor, Sports & Travel
+Price: $32.99
+Description: Weather-resistant LED headlamp offering flood and spotlight modes for night trail runs and camping.Features: Red night-vision mode, tiltable 60-degree beam, USB-C rechargeable, motion-sensor hands-free switch.
+
+Title: AeroHammock Double Parachute Camping Hammock
+Category: Outdoor, Sports & Travel
+Price: $29.99
+Description: Triple-stitched ripstop nylon hammock supporting up to 500 lbs while packing down to grapefruit size.Features: Tree-friendly daisy-chain straps included, lightweight aluminum carabiners, attached stuff sack.
+
+Title: AquaFilter Personal Water Filter Straw
+Category: Outdoor, Sports & Travel
+Price: $19.95
+Description: Emergency and backcountry filtration straw removing 99.9999% of waterborne bacteria and microplastics.Features: Filters up to 4,000 liters, 0.1-micron hollow fiber membrane, weighs 2 oz, threads onto standard bottles.
+
+Title: CompressPack Travel Packing Cubes (6-Piece Set)
+Category: Outdoor, Sports & Travel
+Price: $27.99
+Description: Double-zipper compression cubes that squeeze air out of clothing to double your suitcase capacity.Features: Ripstop water-resistant nylon, breathable mesh top panels, separate laundry bag included.
+
+Title: GlobePlug Universal All-in-One Travel Adapter
+Category: Outdoor, Sports & Travel
+Price: $26.99
+Description: Compact international power adapter covering over 150 countries with built-in USB-C fast charging.Features: US/UK/EU/AU retractable prongs, dual USB-C + dual USB-A ports, dual 8A overload fuses.
+
+Title: SolarFold 28W Portable Camping Solar Panel
+Category: Outdoor, Sports & Travel
+Price: $79.99
+Description: Foldable monocrystalline solar charger that powers phones and power banks directly from sunlight.Features: 23.5% high conversion efficiency, IPX4 splashproof fabric, dual USB ports, carabiner loops for packs.
+
+Office, Books & Hobby
+Title: ErgoLift Aluminum Laptop Stand
+Category: Office, Books & Hobby
+Price: $34.99
+Description: Sturdy ventilated desk riser that elevates your laptop to eye level to improve posture and airflow.Features: Fits 10" to 17" laptops, non-slip silicone pads, open-back heat dissipation, cable management slot.
+
+Title: GridMaster Dotted Hardcover Bullet Journal (A5)
+Category: Office, Books & Hobby
+Price: $18.99
+Description: Lay-flat thread-bound notebook featuring thick 120gsm ivory paper that prevents fountain pen bleed-through.Features: 200 numbered pages, 5mm dot grid, two ribbon bookmarks, expandable inner back pocket.
+
+Title: DeskMat Vegan Leather & Felt Pad (35" x 17")
+Category: Office, Books & Hobby
+Price: $29.95
+Description: Dual-sided oversized desk mat protecting your workspace while providing a smooth surface for mouse tracking.Features: Waterproof PU leather side, warm wool-felt reverse side, stitched edges, rolls up with strap.
+
+Title: ChronoCube Pomodoro Desk Productivity Timer
+Category: Office, Books & Hobby
+Price: $21.99
+Description: Gravity-activated flip timer with preset intervals (5, 15, 25, 50 minutes) for focused work sprints.Features: Silent vibration or chime alert, LED countdown display, USB-C rechargeable, compact 2.5-inch cube.
+
+Title: FineLine Architectural Micro-Pen Set (12-Pack)
+Category: Office, Books & Hobby
+Price: $16.99
+Description: Waterproof, fade-proof archival pigment ink pens in assorted nib sizes for sketching, journaling, and drafting.Features: Nib sizes from 0.03mm to brush tip, smear-free quick-drying ink, metal pocket clips.
+
+Title: AcousTile Hexagonal Sound-Absorbing Wall Panels (12-Pack)
+Category: Office, Books & Hobby
+Price: $36.99
+Description: High-density beveled polyester acoustic tiles that reduce echo in home offices and recording rooms.Features: Self-adhesive peel-and-stick backing, flame-retardant eco-felt, NRC 0.9 noise reduction rating.
+
+Title: MagBoard Glass Dry-Erase Desk Whiteboard
+Category: Office, Books & Hobby
+Price: $32.99
+Description: Angled tempered-glass desktop memo board that sits neatly between your keyboard and monitor.Features: Stain-proof surface, hidden accessory storage tray, magnetic surface, marker and eraser included.
+
+Title: CableTidy Under-Desk Cable Management Tray
+Category: Office, Books & Hobby
+Price: $28.99
+Description: No-drill clamp-on steel mesh basket that conceals power strips, adapters, and tangled cords under your desk.Features: Holds up to 15 lbs, fits desks up to 2" thick, includes reusable cable ties, powder-coated finish.
+
+Title: ArtEase Tabletop Beechwood Easel Box
+Category: Office, Books & Hobby
+Price: $44.99
+Description: Portable folding sketchbox easel with compartmentalized storage drawers for brushes, paints, and pencils.Features: Adjustable canvas tilt angle, holds canvases up to 21" tall, leather carry handle, brass latches.
+
+Title: FocusPod Noise-Reducing Earplugs
+Category: Office, Books & Hobby
+Price: $24.95
+Description: Reusable soft silicone acoustic earplugs that lower background chatter by 24dB without muffling clarity.Features: 4 ear-tip sizes (XS–L), washable hypoallergenic silicone, keychain carry case included.
+
+Pet Supplies & Automotive
+Title: OrthoPlush Bolster Memory Foam Dog Bed
+Category: Pet Supplies
+Price: $69.99
+Description: Supportive orthopedic pet sofa designed to cushion aging joints while providing wrap-around head bolsters.Features: Waterproof inner liner, removable machine-washable plush cover, non-skid bottom, medium/large sizes.
+
+Title: AutoFeeder Smart Wi-Fi Pet Food Dispenser
+Category: Pet Supplies
+Price: $74.99
+Description: Programmable automatic dry-food feeder allowing you to schedule up to 10 portion-controlled meals daily.Features: 4L airtight hopper, dual power (AC + backup battery), custom 10-second voice meal call, stainless bowl.
+
+Title: PureStream Stainless Steel Cat Water Fountain
+Category: Pet Supplies
+Price: $34.99
+Description: Ultra-quiet circulating pet fountain encouraging cats and small dogs to drink fresh, oxygenated water.Features: 304 surgical-grade stainless steel, triple-action carbon filter, 2.5L capacity, dishwasher safe.
+
+Title: DeShedPro Undercoat Grooming Brush
+Category: Pet Supplies
+Price: $22.99
+Description: Ergonomic stainless-steel deshedding tool that gently removes loose undercoat fur without damaging topcoats.Features: Quick-release hair ejector button, non-slip rubber grip, reduces shedding up to 90%.
+
+Title: ReflectiveWalk No-Pull Padded Dog Harness
+Category: Pet Supplies
+Price: $26.95
+Description: Breathable mesh chest harness featuring front and back D-rings to discourage leash pulling comfortably.Features: 360-degree 3M reflective stitching, top traffic control handle, 4 adjustable straps, quick-snap buckles.
+
+Title: JumpStart 1500A Portable Car Battery Booster
+Category: Automotive
+Price: $79.99
+Description: Compact lithium jump starter capable of reviving dead 12V car, truck, and boat batteries in seconds.Features: Spark-proof smart clamps, built-in 400-lumen SOS flashlight, dual USB power bank outputs, carry case.
+
+Title: TirePro Digital Cordless Tire Inflator
+Category: Automotive
+Price: $49.99
+Description: Rechargeable portable air compressor with auto shut-off for cars, motorcycles, bicycles, and sports balls.Features: 150 PSI max pressure, real-time LCD pressure gauge, 4 preset modes, braided air hose.
+
+Title: TrunkLock Collapsible Cargo Organizer
+Category: Automotive
+Price: $34.95
+Description: Heavy-duty 600D Oxford fabric trunk organizer that keeps groceries, tools, and emergency gear secure.Features: 3 expandable compartments, removable insulated cooler bag, non-slip bottom strips, folds flat.
+
+Title: MagVent Qi2 Magnetic Car Mount Charger
+Category: Automotive
+Price: $39.99
+Description: Secure air-vent and dashboard phone mount delivering 15W fast magnetic wireless charging on bumpy roads.Features: 360-degree rotating ball joint, steel hook vent clamp, N52 neodymium magnets, USB-C cable included.
+
+Title: VacAuto High-Power 12V Car Handheld Vacuum
+Category: Automotive
+Price: $35.99
+Description: Compact corded car vacuum with strong cyclonic suction to clean pet hair, sand, and crumbs from seats.Features: 16-foot power cord, washable HEPA filter, crevice nozzle and brush attachments, storage bag.

@@ -2,6 +2,7 @@ package com.souvik.aiassistant.controller;
 
 import org.springframework.web.bind.annotation.RestController;
 
+import java.util.List;
 import java.util.Map;
 
 import org.springframework.ai.chat.client.ChatClient;
@@ -12,31 +13,39 @@ import org.springframework.ai.chat.model.ChatModel;
 import org.springframework.ai.chat.model.ChatResponse;
 import org.springframework.ai.chat.prompt.Prompt;
 import org.springframework.ai.chat.prompt.PromptTemplate;
+import org.springframework.ai.document.Document;
+import org.springframework.ai.embedding.EmbeddingModel;
+import org.springframework.ai.vectorstore.VectorStore;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.PostMapping;
-import org.springframework.web.bind.annotation.RequestBody;
-
 
 
 @RestController
 @RequestMapping("api")
 public class AIController {
 
+    private final VectorStore vectorStore;
+
 	 private final ChatModel chatModel;
 	 private final ChatClient chatClient;
 	 private final ChatClient chatClientbuilder;
+	 //@Qualifier("openAiChatModel")
+	 private final EmbeddingModel embeddingModel;
 	 
-	    public AIController(ChatModel chatModel, ChatClient.Builder builder) {
+	    @SuppressWarnings("removal")
+		public AIController(ChatModel chatModel, ChatClient.Builder builder, EmbeddingModel embeddingModel, VectorStore vectorStore) {
 	        this.chatModel = chatModel;
 	        this.chatClient= ChatClient.create(chatModel);
 	        ChatMemory chatmemory= MessageWindowChatMemory.builder().build();
 	        this.chatClientbuilder= builder
 	        		.defaultAdvisors(MessageChatMemoryAdvisor.builder(chatmemory).build())
 	        		.build();
+	        this.embeddingModel= embeddingModel;
+	        this.vectorStore = vectorStore;
 	    }
 	    
 	    @GetMapping("chatmodel/{message}")
@@ -53,7 +62,8 @@ public class AIController {
 	        return ResponseEntity.ok(response);
 	    }
 	    
-	    @GetMapping("chatclientbuilder/{message}")
+	    @SuppressWarnings("removal")
+		@GetMapping("chatclientbuilder/{message}")
 	    public ResponseEntity<String> AIChatClientBuilderReply(@PathVariable String message) {
 	    	ChatResponse chatresponse= chatClientbuilder
 	    			.prompt(message)
@@ -68,7 +78,7 @@ public class AIController {
 	    }
 	    
 	    @PostMapping("chatclient/movierecommend")
-	    public ResponseEntity<String> aimovierecommend(@RequestParam String year, @RequestParam String lang, @RequestParam String genre) {
+	    public ResponseEntity<String> AiMovieRecommend(@RequestParam String year, @RequestParam String lang, @RequestParam String genre) {
 	    	String response=null;
 	    	String template = """
 	    			I want to watch a move around the year {year}, movie should be in {lang} language. It should be of {genre} genre.
@@ -96,4 +106,29 @@ public class AIController {
 	    	return ResponseEntity.ok(response);
 	    }
 	    
+	    @PostMapping("embedding")
+	    public float[] getembedding(@RequestParam String text) {
+	    	return embeddingModel.embed(text);		
+	    }
+	    
+	    @PostMapping("cosinesimilarity")
+	    public double getsimilarity(@RequestParam String text1, @RequestParam String text2) {
+	    	float num=0l;
+	    	float a2=0l,b2=0l;
+	    	float[] a=getembedding(text1);
+	    	float[] b=getembedding(text2);
+	    	
+	    	for(int i=0;i<a.length; i++) {
+	    		num+=a[i]*b[i];
+	    		 a2+= Math.pow(a[i],2);
+	    		 b2+= Math.pow(b[i],2);
+	    	}
+	    	
+	    	return num/ Math.sqrt(a2)*Math.sqrt(b2);
+	    }
+	    
+	    @PostMapping("productsemanticsimilarity")
+	    public List<Document> getproductsimilarity(@RequestParam String text1) {
+	    	return vectorStore.similaritySearch(text1);
+	    }
 }
