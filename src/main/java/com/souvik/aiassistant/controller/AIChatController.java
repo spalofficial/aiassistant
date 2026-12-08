@@ -7,6 +7,7 @@ import java.util.Map;
 
 import org.springframework.ai.chat.client.ChatClient;
 import org.springframework.ai.chat.client.advisor.MessageChatMemoryAdvisor;
+import org.springframework.ai.chat.client.advisor.vectorstore.QuestionAnswerAdvisor;
 import org.springframework.ai.chat.memory.ChatMemory;
 import org.springframework.ai.chat.memory.MessageWindowChatMemory;
 import org.springframework.ai.chat.model.ChatModel;
@@ -25,8 +26,8 @@ import org.springframework.web.bind.annotation.PostMapping;
 
 
 @RestController
-@RequestMapping("api")
-public class AIController {
+@RequestMapping("api/chat")
+public class AIChatController {
 
     private final VectorStore vectorStore;
 
@@ -37,7 +38,7 @@ public class AIController {
 	 private final EmbeddingModel embeddingModel;
 	 
 	    @SuppressWarnings("removal")
-		public AIController(ChatModel chatModel, ChatClient.Builder builder, EmbeddingModel embeddingModel, VectorStore vectorStore) {
+		public AIChatController(ChatModel chatModel, ChatClient.Builder builder, EmbeddingModel embeddingModel, VectorStore vectorStore) {
 	        this.chatModel = chatModel;
 	        this.chatClient= ChatClient.create(chatModel);
 	        ChatMemory chatmemory= MessageWindowChatMemory.builder().build();
@@ -130,5 +131,16 @@ public class AIController {
 	    @PostMapping("productsemanticsimilarity")
 	    public List<Document> getproductsimilarity(@RequestParam String text1) {
 	    	return vectorStore.similaritySearch(text1);
+	    }
+	    
+		@PostMapping("rag")
+	    public ResponseEntity<String> AIRagReply(@RequestParam String message) {
+	    	ChatResponse chatresponse= chatClient
+	    			.prompt(message)
+	    			.advisors(QuestionAnswerAdvisor.builder(vectorStore).build())
+	    			.call()
+	    			.chatResponse();
+	    	String response=chatresponse.getResult().getOutput().getText();
+	        return ResponseEntity.ok(response);
 	    }
 }
