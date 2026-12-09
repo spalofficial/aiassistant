@@ -1,5 +1,7 @@
 package com.souvik.aiassistant.controller;
 
+
+import java.net.URI;
 import java.util.Map;
 
 import org.springframework.beans.factory.annotation.Value;
@@ -12,28 +14,27 @@ import org.springframework.web.client.RestClient;
 
 import tools.jackson.databind.JsonNode;
 
-
-
-
 @RestController
 @RequestMapping("api/image")
 public class AIImageController {
-	
 
     private final RestClient restClient;
-    private final String apiKey;
+    private final String accountId;
+    private final String apiToken;
     private final String imageModel;
 
     public AIImageController(
-            @Value("${spring.ai.openai.api-key}") String apiKey,
-            @Value("${openrouter.image.model}") String imageModel,
+            @Value("${cloudflare.account-id}") String accountId,
+            @Value("${cloudflare.api-token}") String apiToken,
+            @Value("${cloudflare.image.model}") String imageModel,
             RestClient.Builder builder) {
 
-        this.apiKey = apiKey;
+        this.accountId = accountId;
+        this.apiToken = apiToken;
         this.imageModel = imageModel;
 
         this.restClient = builder
-                .baseUrl("https://openrouter.ai/api/v1")
+                .baseUrl("https://api.cloudflare.com/client/v4")
                 .build();
     }
 
@@ -41,20 +42,24 @@ public class AIImageController {
     public String genImage(@RequestParam String text) {
 
         JsonNode response = restClient.post()
-                .uri("/images")
-                .header("Authorization", "Bearer " + apiKey)
+        		.uri(URI.create(
+        			    "https://api.cloudflare.com/client/v4/accounts/"
+        			    + accountId
+        			    + "/ai/run/"
+        			    + imageModel
+        			))
+                .header("Authorization", "Bearer " + apiToken)
                 .contentType(MediaType.APPLICATION_JSON)
                 .body(Map.of(
-                        "model", imageModel,
-                        "prompt", text,
-                        "response_format", "url"
+                        "prompt", text
                 ))
                 .retrieve()
                 .body(JsonNode.class);
 
-        return response.path("data")
-                .path(0)
-                .path("url")
+        String image = response.path("result")
+                .path("image")
                 .asText();
+
+        return "data:image/jpeg;base64," + image;
     }
 }
